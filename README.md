@@ -1,12 +1,12 @@
 <!-- ============================================================
-  SETUP: replace every YOUR_USERNAME with your GitHub username.
-  Create a PUBLIC repo named exactly YOUR_USERNAME, add this file as README.md.
+  SETUP: replace every houssinort-ship-it with your GitHub username.
+  Create a PUBLIC repo named exactly houssinort-ship-it, add this file as README.md.
 ============================================================ -->
 
 <!-- ========================== BANNER ========================== -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=240&section=header&text=Houssin%20Rtimi&fontSize=60&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineering%20Student%20%7C%20Applied%20AI%20%26%20Full-Stack%20Development&descSize=18&descAlignY=58&animation=fadeIn" alt="Houssin Rtimi banner" />
+<img width="100%" src="assets/banner.svg" alt="Houssin Rtimi banner" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=700&lines=Software+Engineering+Student+%40+ESSAT+Gab%C3%A8s;Java+%7C+Python+%7C+PHP+%7C+Laravel+%7C+React;Computer+Vision+%26+RAG+%2F+Agentic+RAG+enthusiast;Looking+for+a+PFE+internship+%E2%80%94+February+2027" alt="Typing animation" />
@@ -14,7 +14,7 @@
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=2c5364&style=flat-square)
+![Profile Views](https://komarev.com/ghpvc/?username=houssinort-ship-it&label=Profile%20views&color=2c5364&style=flat-square)
 ![Location](https://img.shields.io/badge/Gab%C3%A8s-Tunisia-0f2027?style=flat-square&logo=googlemaps&logoColor=white)
 ![PFE](https://img.shields.io/badge/PFE%20Internship-February%202027-success?style=flat-square)
 
@@ -110,7 +110,7 @@ I'm **Houssin Rtimi**, a final-year **software engineering student** at **ESSAT 
 | 📇 **Java Contact Management System** | Console app with CRUD for contacts, addresses and phone numbers | Java, JDBC, MySQL |
 | 🏖️ **Visiter Gabès** | Tourism website for the city of Gabès | Vanilla JavaScript |
 
-> 🔗 Add links to your repositories here, e.g. `[View repo](https://github.com/YOUR_USERNAME/repo-name)`.
+> 🔗 Add links to your repositories here, e.g. `[View repo](https://github.com/houssinort-ship-it/repo-name)`.
 
 ---
 
@@ -118,16 +118,16 @@ I'm **Houssin Rtimi**, a final-year **software engineering student** at **ESSAT 
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=houssinort-ship-it&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=houssinort-ship-it&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=houssinort-ship-it&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&row=1&column=7" alt="Trophies" />
+<img src="https://github-profile-trophy.vercel.app/?username=houssinort-ship-it&theme=tokyonight&no-frame=true&row=1&column=7" alt="Trophies" />
 
 </div>
 
@@ -157,8 +157,5 @@ I'm **Houssin Rtimi**, a final-year **software engineering student** at **ESSAT 
 <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-0f2027?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="Footer" />
 
 </div>
