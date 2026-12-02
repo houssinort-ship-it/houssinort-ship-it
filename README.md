@@ -110,7 +110,7 @@ I'm **Houssin Rtimi**, a final-year **software engineering student** at **ESSAT 
 | 📇 **Java Contact Management System** | Console app with CRUD for contacts, addresses and phone numbers | Java, JDBC, MySQL |
 | 🏖️ **Visiter Gabès** | Tourism website for the city of Gabès | Vanilla JavaScript |
 
-> 🔗 Add links to your repositories here, e.g. `[View repo](https://github.com/houssinort-ship-it/repo-name)`.
+
 
 ---
 
